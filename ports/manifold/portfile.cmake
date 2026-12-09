@@ -9,7 +9,6 @@ vcpkg_cmake_configure(
     SOURCE_PATH "${SOURCE_PATH}"
     OPTIONS
         -DMANIFOLD_TEST=OFF
-        -DMANIFOLD_CROSS_SECTION=ON
         -DMANIFOLD_CBIND=ON
         -DMANIFOLD_DOWNLOADS=OFF
         -DMANIFOLD_PYBIND=OFF
@@ -26,4 +25,10 @@ file(REMOVE_RECURSE
 )
 
 file(INSTALL "${CMAKE_CURRENT_LIST_DIR}/usage" DESTINATION "${CURRENT_PACKAGES_DIR}/share/${PORT}")
-vcpkg_install_copyright(FILE_LIST "${SOURCE_PATH}/LICENSE")
+vcpkg_install_copyright(
+    FILE_LIST
+        "${SOURCE_PATH}/LICENSE"
+        "${SOURCE_PATH}/include/manifold/math.h"
+        "${SOURCE_PATH}/src/svd.h"
+        "${SOURCE_PATH}/src/disjoint_sets.h"
+)
