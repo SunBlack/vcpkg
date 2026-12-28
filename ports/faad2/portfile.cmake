@@ -2,7 +2,7 @@ vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO FreewareAdvancedAudio/faad2
     REF "${VERSION}"
-    SHA512 19f66bf811b3debf2230debba2f9978c06172444be5fbd8046112e4e01736a81ef302bde66221742d132fd06e4c8167bc79f76a1434a6e7ff16fcd13cf5ef9e7
+    SHA512 87ccf0a05f9e89b37b9b853cdf806bd00e9da3f0dc65e2d331871e916d5cdd468a0272c0d5660f4fb76e71994baa1318b756489ef59fd677442343b38b1973b3
     HEAD_REF master
     PATCHES
         fix-arm-thumb-inline-asm.patch
